@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://quicklink.hnode.me/"><b>웹사이트</b></a> ·
-  <a href="https://github.com/hojin-v/QuickLink-download/releases/download/v0.8.10/QuickLink-0.8.10-linux-x64.deb"><b>Linux (.deb) 다운로드</b></a> ·
+  <a href="https://github.com/hojin-v/QuickLink-download/releases/download/v0.8.15/QuickLink-0.8.15-linux-x64.deb"><b>Linux (.deb) 다운로드</b></a> ·
   <a href="https://play.google.com/store/apps/details?id=com.hnode.quicklink"><b>Google Play</b></a> ·
   <a href="https://github.com/hojin-v/QuickLink-download/releases/latest">최신 릴리스</a>
 </p>
@@ -43,11 +43,11 @@
 
 <p align="center"><sub>실제 앱 화면 예시입니다. 버전과 기기에 따라 화면은 달라질 수 있습니다.</sub></p>
 
-- **파일·폴더 전송 & 공유 탐색** — 휴대폰과 PC 사이에서 파일·폴더를 빠르게 주고받고, 통합된 **파일** 탭에서 주고받은 파일과 공유 폴더를 목록·격자 보기로 한곳에서 관리합니다.
-- **양방향 클립보드 & 새 사진 동기화** — PC와 모바일 사이에서 텍스트·이미지를 동기화하며, Android 상단 알림과 기기 카드의 **클립보드 보내기**로 현재 앱을 벗어나지 않고 바로 전송할 수 있습니다. 사진 동기화를 켜면 새로 촬영한 사진을 PC로 자동 전달합니다.
-- **원격 화면 & 네이티브 트랙패드** — 화질 프리셋(`자동 균형` · `선명` · `60fps`), **이 기기 / PC 스피커 소리 개별 선택**, 직접 터치·트랙패드 전환, 기존 모니터 배율을 유지하는 확장 모니터와 감도·한 손 스크롤을 지원하는 트랙패드를 제공합니다.
-- **기기 제어 허브** — 연결된 PC의 음량, 미디어 재생, 발표 슬라이드, 화면 잠금, 화면 유지, 화면 캡처와 휴대폰 알림을 한 화면에서 제어합니다.
-- **내 기기 승인으로 안전하게 연결** — 승인된 내 기기끼리 암호화해 직접 연결하며, 받은 파일과 연결 설정은 업데이트·제거 시에도 안전하게 보존됩니다.
+- **5 GHz Wi-Fi Direct 초고속 파일 전송** — 큰 파일(16 MiB 이상)을 보낼 때 기존 Wi-Fi 인터넷을 끊지 않고 기기끼리 5 GHz 직결 + 멀티스레드 TLS 1.3으로 빠르게 전송합니다(실측 최대 40 MB/s 이상, 환경별 폴백 지원).
+- **백그라운드 공유·이어 보내기 & 통합 파일 탭** — 대용량 전송 중 **닫고 계속 보내기**, 끊긴 파일 이어 보내기, 공유 폴더 탐색을 목록·격자 보기로 한곳에서 관리합니다.
+- **양방향 클립보드 & 새 사진 동기화** — PC와 모바일 사이에서 텍스트·이미지를 동기화하며, Android 무선 디버깅 단계별 빠른 이동 안내로 백그라운드 자동 공유를 쉽게 설정할 수 있습니다. 사진 동기화를 켜면 새로 촬영한 사진을 PC로 자동 전달합니다.
+- **1:1 중심 홈 화면 & 원격 화면·트랙패드** — 자주 쓰는 PC에 집중하고 필요할 때 바로 전환하는 1:1 중심 화면, 화질 프리셋(`자동 균형` · `선명` · `60fps`), **이 기기 / PC 스피커 소리 개별 선택**, 직접 터치·트랙패드 전환과 확장 모니터를 제공합니다.
+- **기기 제어 허브 & 안전한 기기 승인** — 연결된 PC의 음량, 미디어 재생, 발표 슬라이드, 화면 잠금, 화면 유지, 화면 캡처를 제어합니다. 승인된 내 기기끼리 암호화해 연결하며 받은 파일과 설정은 업데이트·제거 시에도 보존됩니다.
 
 ## 다운로드
 
@@ -55,8 +55,8 @@
 
 | 플랫폼 | 최신 정식 버전 | 다운로드 | 비고 |
 | --- | --- | --- | --- |
-| **Linux x64** | `v0.8.10` | [Ubuntu·Debian (.deb)](https://github.com/hojin-v/QuickLink-download/releases/download/v0.8.10/QuickLink-0.8.10-linux-x64.deb) · [압축본 (.tar.gz)](https://github.com/hojin-v/QuickLink-download/releases/download/v0.8.10/QuickLink-0.8.10-linux-x64.tar.gz) · [전체 파일](https://github.com/hojin-v/QuickLink-download/releases/latest) | Ubuntu·Debian은 `.deb`만 받으면 됩니다. |
-| **Android** | `0.8.12` | [Google Play에서 다운로드](https://play.google.com/store/apps/details?id=com.hnode.quicklink) | 무료 · Google Play 제공 |
+| **Linux x64** | `v0.8.15` | [Ubuntu·Debian (.deb)](https://github.com/hojin-v/QuickLink-download/releases/download/v0.8.15/QuickLink-0.8.15-linux-x64.deb) · [압축본 (.tar.gz)](https://github.com/hojin-v/QuickLink-download/releases/download/v0.8.15/QuickLink-0.8.15-linux-x64.tar.gz) · [전체 파일](https://github.com/hojin-v/QuickLink-download/releases/latest) | Ubuntu·Debian은 `.deb`만 받으면 됩니다. |
+| **Android** | `0.8.12` (공개) / `0.8.15` (배포 대기) | [Google Play에서 다운로드](https://play.google.com/store/apps/details?id=com.hnode.quicklink) | 무료 · Google Play 제공 (`0.8.15`는 업로드 키 재설정 대기 해제 후 제출 예정) |
 | **Windows** | 준비 중 | [새 배포 확인](https://github.com/hojin-v/QuickLink-download/releases) | 호환성 검증 중 (정식 파일 미제공) |
 
 > 릴리스에 함께 첨부된 대응 소스·라이선스 자료는 재빌드용이며 일반 설치에는 필요하지 않습니다.
@@ -80,11 +80,11 @@
 <details>
 <summary><b>버전 규칙과 파일 무결성 검증</b></summary>
 
-- 정식 배포는 `0.8.10` 같은 **`x.y.z`**, 비공개 베타 수정본은 `0.8.10-1` 같은 **`x.y.z-n`**으로 구분합니다.
+- 정식 배포는 `0.8.15` 같은 **`x.y.z`**, 비공개 베타 수정본은 `0.8.13-1` 같은 **`x.y.z-n`**으로 구분합니다.
 - 정식 수정은 패치 버전 자체를 올리며 이미 공개한 파일은 덮어쓰지 않습니다.
 - 수동 다운로드 파일은 릴리스에 함께 제공하는 `DESKTOP-SHA256SUMS.txt`로 SHA-256 해시를 검증할 수 있습니다.
 - `updates.json`은 QuickLink PC 앱이 내장 공개 키([keys/updates.pem](keys/updates.pem))로 검증하는 서명된 정식 업데이트 정보입니다.
-- 업데이트 서명 공개 키가 교체(SHA-256 `947e5b03...`)된 이후 배포되는 정식 버전으로 전환할 때, 이전 공개 키가 내장된 구버전(`v0.8.10` 이하)에서는 자동 업데이트 대신 최신 설치 파일을 1회 수동 설치해 주세요.
+- 업데이트 서명 공개 키가 교체(SHA-256 `947e5b03...`)된 이후 첫 정식 버전(`v0.8.15`)입니다. 이전 공개 키가 내장된 구버전(`v0.8.10` 이하)에서는 자동 업데이트 대신 `v0.8.15` 설치 파일을 1회 수동 설치해 주세요.
 
 </details>
 

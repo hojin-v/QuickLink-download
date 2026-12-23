@@ -56,7 +56,7 @@
 | 플랫폼 | 최신 정식 버전 | 다운로드 | 비고 |
 | --- | --- | --- | --- |
 | **Linux x64** | `v0.8.15` | [Ubuntu·Debian (.deb)](https://github.com/hojin-v/QuickLink-download/releases/download/v0.8.15/QuickLink-0.8.15-linux-x64.deb) · [압축본 (.tar.gz)](https://github.com/hojin-v/QuickLink-download/releases/download/v0.8.15/QuickLink-0.8.15-linux-x64.tar.gz) · [전체 파일](https://github.com/hojin-v/QuickLink-download/releases/latest) | Ubuntu·Debian은 `.deb`만 받으면 됩니다. |
-| **Android** | `0.8.12` (공개) / `0.8.15` (배포 대기) | [Google Play에서 다운로드](https://play.google.com/store/apps/details?id=com.hnode.quicklink) | 무료 · Google Play 제공 (`0.8.15`는 업로드 키 재설정 대기 해제 후 제출 예정) |
+| **Android** | `0.8.15` | [Google Play에서 다운로드](https://play.google.com/store/apps/details?id=com.hnode.quicklink) | 무료 · Google Play 제공 |
 | **Windows** | 준비 중 | [새 배포 확인](https://github.com/hojin-v/QuickLink-download/releases) | 호환성 검증 중 (정식 파일 미제공) |
 
 > 릴리스에 함께 첨부된 대응 소스·라이선스 자료는 재빌드용이며 일반 설치에는 필요하지 않습니다.
